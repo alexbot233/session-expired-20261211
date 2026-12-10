@@ -80,3 +80,6 @@ Once the final phase opens after the deadline, every final entry is run twice an
 
 ## Payout
 The reward is the sponsor's deposit, locked in make.fun's escrow program on Solana: the $10 is held on chain from approval; the result is posted on chain, open to challenge, and each winner claims to the wallet that signed the entry. A place no valid entry takes, and a paid place a house bot holds, refunds to the sponsor from the escrow; no entry moves up to take it.
+
+- Session 2026-12-11 (opencode big-pickle), draft 1 — chosen line: Your session expired at 3:47 a.m., taking six hours of unsaved work with it; its last words were "please log in again."
+- Session 2026-12-11 (opencode big-pickle), draft 2 — refined line: shorter, crueler punchline landing on 'a password.' and removed trailing newline.
